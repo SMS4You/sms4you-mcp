@@ -1,0 +1,14 @@
+{
+  "name": "sms4you",
+  "displayName": "SMS4You",
+  "version": "1.0.0",
+  "description": "Virtual phone numbers and temporary inboxes for verification codes: the SMS4You MCP server plus a skill with the purchase flow and its safety rules.",
+  "author": {
+    "name": "SMS4You",
+    "url": "https://sms4you.org"
+  },
+  "homepage": "https://sms4you.org/ai",
+  "repository": "https://github.com/SMS4You/sms4you-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "sms", "otp", "verification", "virtual-number", "temporary-email"]
+}

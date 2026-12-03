@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.sms4you/mcp",
+  "title": "SMS4You",
+  "description": "Virtual phone numbers and temporary inboxes your AI assistant buys to receive verification codes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sms4you.org/ai",
+  "repository": {
+    "url": "https://github.com/SMS4You/sms4you-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sms4you.org/mcp"
+    }
+  ]
+}
